@@ -14,4 +14,4 @@ Welcome to the new_monsters wiki!
 ## CSS
 * Corporate design ;) with artwork from Rebecca(?)
 
-# Deploy (connect to rubymonstas.org)
+## Deploy (connect to rubymonstas.org)
