@@ -5,6 +5,7 @@ Welcome to the new_monsters wiki!
 ## Admin section:
 * Basic authentification (one password for all admin people, no user accounts)
 * Notification functionality in admin section (not automatic at first)
+
 ### Index view of signed up aspiring new monsters:
 * :heavy_check_mark: Get rid of seperate "Show" and "Edit" functions of list entries
 * :heavy_check_mark: Show date of sign up
