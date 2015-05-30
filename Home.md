@@ -8,9 +8,9 @@ Welcome to the new_monsters wiki!
 * Notification functionality in admin section (not automatic at first)
 
 ### Index view of signed up aspiring new monsters:
-:heavy_check_mark: Get rid of seperate "Show" and "Edit" functions of list entries
-:heavy_check_mark: Show date of sign up
-:heavy_check_mark: Add table column "already notified"
+:heavy_check_mark: Get rid of seperate "Show" and "Edit" functions of list entries<br>
+:heavy_check_mark: Show date of sign up<br>
+:heavy_check_mark: Add table column "already notified"<br>
 :heavy_check_mark: Make table entries sortable (e.g. notified or not)
 
 ## :heavy_check_mark: Landing page after submitting form
