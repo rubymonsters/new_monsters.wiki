@@ -1,5 +1,5 @@
 # Generate a scaffold (= a model view controller structure) for the model "user"
-The "rails generate scaffold ..." command generates (a lot of) files and adds them to the app's file tree:
+The "rails generate scaffold ..." command generates (a lot of) files and adds them to the app's file tree, most importantly:
 
 ## a (data) model (a class that inherits from ActiveRecord::Base)
 
@@ -12,7 +12,7 @@ The "rails generate scaffold ..." command generates (a lot of) files and adds th
  
 ## stylesheets
 
-- ...
+
 
 # Edit the web form using form helper methods
 
@@ -20,12 +20,13 @@ The "rails generate scaffold ..." command generates (a lot of) files and adds th
 # Delete a column of the model's database table
 - create a migration file through the command line
 - run the migration with `rake db:migrate`
+- manually delete references to it in other files
 
 # Add a column to the model's database table, set a default value for it
 - create a migration file through the command line
 - run the migration with `rake db:migrate`
 
-# Add validations for certain web form fields
+# Add validations for some of the web form fields
 - use regular expressions to define valid input (--> rubular.com)
 - define error messages in case fields (that shouldn't) are left blank or invalid input is given in config/locales/en.yml
 
