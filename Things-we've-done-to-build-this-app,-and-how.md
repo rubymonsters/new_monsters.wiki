@@ -1,17 +1,17 @@
 # Generate a scaffold (= a model view controller structure) for the model "user"
 The "rails generate scaffold ..." command generates (a lot of) files and adds them to the app's file tree, most importantly:
 
-## a (data) model, i.e. a class that inherits from ActiveRecord::Base
-
-## views (all views are rendered inside a layout that provides the complete structure of an HTML document, see app/views/layouts)
-- "new" view
-- web form to create a record (in our case: sign up a user) - this is rendered inside "new"
-- index view of all records
-
-## a controller (a class that inherits from ApplicationController)
- 
-## stylesheets
-
+* a (data) model, i.e. a class that inherits from ActiveRecord::Base (`app/models/user.rb`)
+* a DB migrations (in `db/migrate/20150323193132_create_users.rb`)
+* views (all views are rendered inside a layout that provides the complete structure of an HTML document, see `app/views/layouts`)
+  - "new" view (`app/views/users/new.html.erb`)
+  - web form to create a record (in our case: sign up a user) - this is rendered inside "new"  (`app/views/users/_form.html.erb`)
+  - index view of all records (`app/views/users/index.html.erb`)
+  - show view for one record (`app/views/users/show.html.erb`)
+  - edit view (`app/views/users/edit.html.erb`), reusing the web form to update a record
+* a controller (a class that inherits from ApplicationController) in `app/controllers/users_controller.rb`
+* stylesheets in `app/assets/stylesheets/users.scss`
+* routes in `config/routes.rb`
 
 
 # Edit the web form using form helper methods
