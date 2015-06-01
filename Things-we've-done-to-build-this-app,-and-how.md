@@ -30,7 +30,7 @@ The "rails generate scaffold ..." command generates (a lot of) files and adds th
 - use regular expressions to define valid input (--> rubular.com)
 - define error messages in case fields (that shouldn't) are left blank or invalid input is given in config/locales/en.yml
 
-# Get rid of 2 (in this case) unnecessary views ("Show" and "Edit") by deleting the files and the links to them/ table cells in other views
+# Get rid of two (in this case) unnecessary views, "Show" and "Edit", by deleting the files and the links to them/ table cells in other views
 
 # Add a column to the index view that shows the date of every sign-up
 - because we used `rails generate scaffold`, the table schema automatically includes a column `created_at` that stores the sign-up date and time
@@ -38,9 +38,10 @@ The "rails generate scaffold ..." command generates (a lot of) files and adds th
 - add the corresponding table cell and heading in the table head row
 
 # Seperate admin and sign up areas:
-- write a new sign up controller based on the users controller
 - define new routes in config/routes.rb
+- write a new sign up controller based on the users controller
 - reuse the web form, adding the new URL
 
 # Add a confirmation page (view)
+- define a route for this in config/routes.rb
 - redirect to it after a new sign-up through the web form (in the signup controller)
