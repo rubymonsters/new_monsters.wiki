@@ -1,7 +1,7 @@
 # Generate a scaffold (= a model view controller structure) for the model "user"
 The "rails generate scaffold ..." command generates (a lot of) files and adds them to the app's file tree, most importantly:
 
-## a (data) model (a class that inherits from ActiveRecord::Base)
+## a (data) model, i.e. a class that inherits from ActiveRecord::Base
 
 ## views (all views are rendered inside a layout that provides the complete structure of an HTML document, see app/views/layouts)
 - "new" view
