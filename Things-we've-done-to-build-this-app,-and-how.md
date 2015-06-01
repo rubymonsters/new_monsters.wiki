@@ -4,8 +4,9 @@ The "rails generate scaffold ..." command generates (a lot of) files and adds th
 ## views
 - web form to create a record (in our case: sign up a user)
 - index view of all records
+
 ## a controller
-- 
+ 
 ## stylesheets
 - ...
 
