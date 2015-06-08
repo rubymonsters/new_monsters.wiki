@@ -4,7 +4,7 @@ Welcome to the new_monsters wiki!
 
 ## Admin section:
 :heavy_check_mark: Separate admin from signup area by writing a new signup controller
-* Basic authentification (one password for all admin people, no user accounts)
+:heavy_check_mark: Basic authentification (one password for all admin people, no user accounts)
 * Notification functionality in admin section (not automatic at first)
 
 ### Index view of signed up aspiring new monsters:
