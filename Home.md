@@ -3,7 +3,7 @@ Welcome to the new_monsters wiki!
 # Features of our app to be completed
 
 ## Admin section:
-:heavy_check_mark: Separate admin from signup area by writing a new signup controller
+:heavy_check_mark: Separate admin from signup area by writing a new signup controller<br>
 :heavy_check_mark: Basic authentification (one password for all admin people, no user accounts)
 * Notification functionality in admin section (not automatic at first)
 
