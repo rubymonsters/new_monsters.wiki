@@ -1,11 +1,16 @@
 Welcome to the new_monsters wiki!
 
 # Features of our app to be completed
-
 ## Admin section:
 :heavy_check_mark: Separate admin from signup area by writing a new signup controller<br>
 :heavy_check_mark: Basic authentification (one password for all admin people, no user accounts)
 * Notification functionality in admin section (not automatic at first)
+
+### Minor problems:
+* fix the html text from the notification-email (has another layout, to see that run: UserMailer.notification_email(user.first).deliver )
+
+### what to do next:
+* add a new action to the user controller to do the mailing thing
 
 ### Index view of signed up aspiring new monsters:
 :heavy_check_mark: Get rid of seperate "Show" and "Edit" functions of list entries<br>
