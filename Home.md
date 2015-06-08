@@ -21,3 +21,10 @@ Welcome to the new_monsters wiki!
 * Corporate design :wink: with artwork from Rebecca(?)
 
 ## Deploy (connect to rubymonstas.org)
+
+## optional improvements:
+### Mails:
+* add a gif to the sent mail (as an attachment)
+* add a layout to the mails being sent 
+
+### 
