@@ -3,14 +3,14 @@ Welcome to the new_monsters wiki!
 # Features of our app to be completed
 ## Admin section:
 :heavy_check_mark: Separate admin from signup area by writing a new signup controller<br>
-:heavy_check_mark: Basic authentification (one password for all admin people, no user accounts)
-* Notification functionality in admin section (not automatic at first)
+:heavy_check_mark: Basic authentification (one password for all admin people, no user accounts)<br>
+:heavy_check_mark: Notification functionality in admin section (not automatic at first)
 
 ### Minor problems:
-* fix the html text from the notification-email (has another layout, to see that run: UserMailer.notification_email(user.first).deliver )
+:heavy_check_mark: fix the html text from the notification-email (has another layout, to see that run: UserMailer.notification_email(user.first).deliver )
 
 ### what to do next:
-* add a new action to the user controller to do the mailing thing
+:heavy_check_mark: add a new action to the user controller to do the mailing thing
 
 ### Index view of signed up aspiring new monsters:
 :heavy_check_mark: Get rid of seperate "Show" and "Edit" functions of list entries<br>
@@ -20,7 +20,7 @@ Welcome to the new_monsters wiki!
 
 ## :heavy_check_mark: Landing page after submitting form
 
-## Improve validations
+## Improve validations :exclamation: 
 
 ## CSS
 * Corporate design :wink: with artwork from Rebecca(?)
@@ -31,5 +31,6 @@ Welcome to the new_monsters wiki!
 ### Mails:
 * add a gif to the sent mail (as an attachment)
 * add a layout to the mails being sent 
+* add an emoji to the button to "send Emails"
 
 ### 
