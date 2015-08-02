@@ -33,6 +33,7 @@ Welcome to the new_monsters wiki!
 ## optional improvements:
 ### Mails:
 * add a gif to the sent mail (as an attachment) <br>
+ DONE for now! TODO: Try to get a gif of a bunch of us dancing with a welcome/heart sign! (if possible) :smiley: <br>
 * add a layout to the mails being sent  <br>
 :heavy_check_mark: add an emoji to the button to "send Emails" <br>
 
