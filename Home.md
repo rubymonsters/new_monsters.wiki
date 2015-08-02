@@ -20,7 +20,11 @@ Welcome to the new_monsters wiki!
 
 # what to do next:
 ## Improve validations :exclamation: 
+### which part?
+
 ## Connect our mailing thing to the actual mail account (smtp)
+### need Sven's input, but otherwise DONE!
+
 ## CSS
 * Corporate design :wink: with artwork from Rebecca(?)
 
