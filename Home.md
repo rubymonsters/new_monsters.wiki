@@ -18,23 +18,26 @@ Welcome to the new_monsters wiki!
 
 ## :heavy_check_mark: Landing page after submitting form <br>
 
-# what to do next:
-## Improve validations :exclamation: 
-* which part?
+## :heavy_check_mark: Improve email validations <br>
 
+## CSS
+* :heavy_check_mark: Corporate design :wink: with artwork from Rebecca(?) <br>
+
+## optionals:
+:heavy_check_mark: add an emoji to the button to "send Emails" <br>
+
+# what to do next:
 ## Connect our mailing thing to the actual mail account (smtp)
 * need Sven's input, but otherwise DONE!
 
-## CSS
-* Corporate design :wink: with artwork from Rebecca(?)
-
-## Deploy (connect to rubymonstas.org)
+## Deploy to heroku
+## connect to rubymonstas.org
 
 ## optional improvements:
 ### Mails:
 * add a gif to the sent mail (as an attachment) <br>
- DONE for now! TODO: Try to get a gif of a bunch of us dancing with a welcome/heart sign! (if possible) :smiley: <br>
-* add a layout to the mails being sent  <br>
-:heavy_check_mark: add an emoji to the button to "send Emails" <br>
+ DONE for now! 
+ TODO: Try to get a gif of a bunch of us dancing with a welcome/heart sign! (if possible) :smiley: <br>
 
-### 
+* add a layout to the mails being sent(?) <br>
+(what? They already have a layout!)
